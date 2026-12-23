@@ -1,5 +1,7 @@
 # The three-point trap
 
+> **Licence change · MITNC-1.0**  This release introduces MITNC-1.0 for the licensable parts of the teaching code, figure and bilingual notes. This change excludes mathematical principles, facts and third-party rights. The AI provenance statement remains in place. [Licence](LICENSE) · [Scope](LICENSE_SCOPE.md)
+
 **Can a liquid-crystal profile be wrong at almost every grid point and still pass at both walls and the midpoint?** · [中文](README.zh-CN.md)
 
 Yes. Add the symmetric disturbance `4x(1−x)(x−½)²` to the computed angle. The three marked points stay exactly where they were. Elsewhere the two curves separate by as much as 0.0625 radians in the continuous perturbation.

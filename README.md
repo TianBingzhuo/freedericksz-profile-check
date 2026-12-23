@@ -47,3 +47,7 @@ The [tests](test_profile.py) compare meshes of 32, 64 and 128 intervals at r = 1
 [Solver](profile_check.py) · [SVG generator](draw.py)
 
 This teaching example was generated from scratch with OpenAI Codex for Bingzhuo Tian. It uses synthetic data and a mathematical model. No course code, handouts or measurements are included. Both methods solve the same idealized equation with floating-point arithmetic. Their agreement checks the implementation within the stated range. Experimental validation of any material is outside this example.
+
+## Maintenance and contributions
+
+The maintainer has limited time and uses AI tools for maintenance and occasional refactoring. Bug reports, fixes, tests, documentation and other useful improvements are welcome through issues and pull requests. The maintainer aims to review contributions and prioritize changes that fit the project and are easy to verify. Synthetic counterexamples, tests and corrections to the derivation are particularly useful. Please distinguish numerical comparisons from physical measurements. There is no fixed review or release schedule, and not every pull request can be merged.
